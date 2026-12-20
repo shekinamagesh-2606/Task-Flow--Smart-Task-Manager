@@ -19,9 +19,9 @@ function closeModal() {
     taskModal.classList.remove("show");
 }
 
-document.getElementById("openTaskForm").addEventListener("click", openModal);
-document.getElementById("openTaskForm2").addEventListener("click", openModal);
-document.getElementById("closeModal").addEventListener("click", closeModal);
+document.getElementById("openTaskForm")?.addEventListener("click", openModal);
+document.getElementById("openTaskForm2")?.addEventListener("click", openModal);
+document.getElementById("closeModal")?.addEventListener("click", closeModal);
 
 taskForm.addEventListener("submit", function(event) {
     event.preventDefault();
